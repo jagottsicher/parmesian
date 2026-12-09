@@ -1,45 +1,53 @@
 # Parmesian 🧀
-## The lazy guy's admin edition...
-### Meet Parmesian now!
 
-*Note*
-This is a dumb copy of a privately maintained repository for the purpose of public releases only.
-Feel free to open issues here. For more information about parmesian visit [www.parmesian.org](https://www.parmesian.org).
+**The lazy guy's admin edition** – a slim, headless Debian derivative for Linux admins and system operators.
 
-Parmesian is a slim 100%-compatible debian derivate to serve different purposes for simple setup of infrastructural installations for linux admins and system operators. Parmesian is focused on the essential elements for system administration and deliberately dispenses with a graphical user interface.
+Parmesian is 100% Debian-compatible. It ships only what is needed to set up and maintain infrastructure and deliberately comes without a graphical user interface. Boot it, log in, get things done.
 
-**Ideas**
+More information: [www.parmesian.org](https://www.parmesian.org)
 
-Name
+> **Note**
+> This repository is a public mirror of a privately maintained project and exists for public releases only.
+> Feel free to [open an issue](https://github.com/jagottsicher/parmesian/issues) here.
 
-Parmesian (as we are not in Universe C-137)
+## Download
 
-**Source**
-Debian, Versioning identical with stable, old stable and so on, "sid" turns to "poopybutthole" as unstable
+Images are published with every [release](https://github.com/jagottsicher/parmesian/releases/latest). Every image is hosted at `downloads.parmesian.org`.
 
-**Versioning**
+| Edition | Purpose | Architectures |
+|---|---|---|
+| **Live** (`min.live.iso`) | Boot from it and try whether Parmesian fits your needs | `amd64`, `armhf`, `arm64` |
+| **Netinst** (`netinst.iso`) | Install Parmesian to disk with the Debian installer | `amd64` |
 
-Identifiers are
+## What you get
 
-12 months ("Fresco") – Mild, slightly elastic, less intense, best for direct consumption.
-24 months ("Vecchio") – Classic aging time, slightly nutty, balanced between mild and savory.
-36 months ("Stravecchio") – More intense, crystallized, with pronounced umami notes.
-48 months and beyond ("Riserva") – Very savory, dry, with distinct salt crystals and complex aromas.
+- Based on the current Debian stable release; the version number follows Debian (e.g. `13.8.0`)
+- Terminal-only system, no desktop packages
+- Admin basics preinstalled: `mc`, `tmux`, `nano`, `vim`, `htop`, `curl`, `wget`, `bash-completion`
+- Sensible defaults: shared `tmux` configuration, `.bashrc`, `.nanorc` for new users and root
+- Parmesian branding: hostname, `os-release`, `motd`, boot menu and splash screen
+- Netinst: graphical installer entries removed, `openssh-server` installed by default
 
-aiming will stay close to the R&M Multiverse: c-137, get-shwifty, jerry, plumbus uswN
+Release identifiers look like `13.8.0x322`: the Debian version followed by the hexadecimal build number.
 
-**Types**
+## Naming
 
-slim live cd - Basis
-slim control desk
-slim remote server
-slim Go, Python, Java, C++, PHP, Rust, Node.js mit neovim developer
-Software
+- **Name:** Parmesian, as we are not in Universe C-137.
+- **Releases:** named after the Rick and Morty universe (Debian *sid* becomes *poopybutthole*).
+- **Maturity grades** (planned), after the cheese:
+  - 12 months, *Fresco*: mild and fresh
+  - 24 months, *Vecchio*: classic, balanced
+  - 36 months, *Stravecchio*: intense, full of umami
+  - 48 months and more, *Riserva*: dry, with salt crystals and complex aromas
 
-Pre-installed and ready-to-use: mc, tmux, tmux settings, ansible, git, aerc, w3m
+## Roadmap
 
-**Optional packages**
+Ideas that are not part of the images yet:
 
-google, aws, azure, aliyun, go, java
+- Variants: *control desk*, *remote server*, and developer images (Go, Python, Java, C++, PHP, Rust, Node.js with neovim)
+- More tools: `ansible`, `git`, `aerc`, `w3m`
+- Optional cloud tooling: Google Cloud, AWS, Azure, Aliyun
 
-Find latest released versions for amd64 and armf as an project in work.
+## License
+
+[Apache License 2.0](LICENSE)
